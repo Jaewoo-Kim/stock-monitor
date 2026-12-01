@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-01",
+    "level2_id": "S7_machinery",
+    "level2_name": "기계·로봇",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 70.5,
+      "rs_3m": 30.48,
+      "breadth_pct": 33.3
+    }
+  },
+  {
     "date": "2026-11-27",
     "level2_id": "S4_food",
     "level2_name": "음식료·담배",
@@ -498,19 +511,6 @@
       "timing_score": 100.0,
       "rs_3m": 22.67,
       "breadth_pct": 100.0
-    }
-  },
-  {
-    "date": "2026-09-08",
-    "level2_id": "S7_defense",
-    "level2_name": "방산·우주항공",
-    "event_type": "timing_watch",
-    "from_state": "hold",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 66.9,
-      "rs_3m": -13.05,
-      "breadth_pct": 0.0
     }
   }
 ]
