@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-09",
+    "level2_id": "S1_software",
+    "level2_name": "소프트웨어·IT서비스",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 72.0,
+      "rs_3m": 31.01,
+      "breadth_pct": 100.0
+    }
+  },
+  {
     "date": "2026-12-08",
     "level2_id": "S7_transport",
     "level2_name": "운송 (해운·항공·물류)",
@@ -500,19 +513,6 @@
     "to_state": "전환",
     "detail": {
       "composite_score": 0.3
-    }
-  },
-  {
-    "date": "2026-09-21",
-    "level2_id": "S7_power",
-    "level2_name": "전력기기·전선",
-    "event_type": "timing_watch",
-    "from_state": "hold",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 63.5,
-      "rs_3m": -15.89,
-      "breadth_pct": 0.0
     }
   }
 ]
