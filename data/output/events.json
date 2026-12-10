@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-10",
+    "level2_id": "S7_machinery",
+    "level2_name": "기계·로봇",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 67.0,
+      "rs_3m": 14.39,
+      "breadth_pct": 33.3
+    }
+  },
+  {
+    "date": "2026-12-10",
+    "level2_id": "S3_auto",
+    "level2_name": "자동차·부품",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 67.5,
+      "rs_3m": -15.23,
+      "breadth_pct": 0.0
+    }
+  },
+  {
     "date": "2026-12-09",
     "level2_id": "S1_software",
     "level2_name": "소프트웨어·IT서비스",
@@ -489,30 +515,6 @@
       "timing_score": 70.9,
       "rs_3m": -2.95,
       "breadth_pct": 60.0
-    }
-  },
-  {
-    "date": "2026-09-24",
-    "level2_id": "S1_battery",
-    "level2_name": "2차전지",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 66.5,
-      "rs_3m": -9.73,
-      "breadth_pct": 40.0
-    }
-  },
-  {
-    "date": "2026-09-21",
-    "level2_id": "S7_power",
-    "level2_name": "전력기기·전선",
-    "event_type": "phase_turn",
-    "from_state": "바닥",
-    "to_state": "전환",
-    "detail": {
-      "composite_score": 0.3
     }
   }
 ]
