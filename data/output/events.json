@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-15",
+    "level2_id": "S7_ship",
+    "level2_name": "조선",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 67.5,
+      "rs_3m": -26.04,
+      "breadth_pct": 0.0
+    }
+  },
+  {
     "date": "2026-12-11",
     "level2_id": "S7_holding",
     "level2_name": "지주·복합기업",
@@ -504,19 +517,6 @@
       "timing_score": 62.6,
       "rs_3m": -8.3,
       "breadth_pct": 40.0
-    }
-  },
-  {
-    "date": "2026-09-30",
-    "level2_id": "S2_internet",
-    "level2_name": "인터넷·플랫폼",
-    "event_type": "timing_watch",
-    "from_state": "hold",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 67.6,
-      "rs_3m": 8.69,
-      "breadth_pct": 0.0
     }
   }
 ]
