@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-16",
+    "level2_id": "S7_machinery",
+    "level2_name": "기계·로봇",
+    "event_type": "timing_buy",
+    "from_state": "watch",
+    "to_state": "buy",
+    "detail": {
+      "timing_score": 97.5,
+      "rs_3m": 32.58,
+      "breadth_pct": 33.3
+    }
+  },
+  {
     "date": "2026-12-15",
     "level2_id": "S7_ship",
     "level2_name": "조선",
@@ -504,19 +517,6 @@
       "timing_score": 81.9,
       "rs_3m": 5.04,
       "breadth_pct": 80.0
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "level2_id": "S1_battery",
-    "level2_name": "2차전지",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 62.6,
-      "rs_3m": -8.3,
-      "breadth_pct": 40.0
     }
   }
 ]
