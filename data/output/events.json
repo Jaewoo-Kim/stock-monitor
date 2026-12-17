@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-17",
+    "level2_id": "S8_chemicals",
+    "level2_name": "화학·석유화학",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 71.5,
+      "rs_3m": 10.07,
+      "breadth_pct": 66.7
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "level2_id": "S1_battery",
+    "level2_name": "2차전지",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 72.5,
+      "rs_3m": 12.2,
+      "breadth_pct": 40.0
+    }
+  },
+  {
     "date": "2026-12-16",
     "level2_id": "S7_machinery",
     "level2_name": "기계·로봇",
@@ -491,32 +517,6 @@
       "timing_score": 67.0,
       "rs_3m": 22.41,
       "breadth_pct": 50.0
-    }
-  },
-  {
-    "date": "2026-10-02",
-    "level2_id": "S1_semiparts",
-    "level2_name": "반도체 소부장",
-    "event_type": "timing_buy",
-    "from_state": "watch",
-    "to_state": "buy",
-    "detail": {
-      "timing_score": 96.9,
-      "rs_3m": 14.06,
-      "breadth_pct": 100.0
-    }
-  },
-  {
-    "date": "2026-10-01",
-    "level2_id": "S1_semiparts",
-    "level2_name": "반도체 소부장",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 81.9,
-      "rs_3m": 5.04,
-      "breadth_pct": 80.0
     }
   }
 ]
