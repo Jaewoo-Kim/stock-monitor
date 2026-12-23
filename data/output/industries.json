@@ -20,19 +20,19 @@
     "timing_state": "watch",
     "timing_score": 57.0,
     "idx_trend_up": 1,
-    "idx_ret_4w": 27.25,
-    "idx_ret_12w": 26.97,
-    "idx_rsi14": 76.2,
+    "idx_ret_4w": 29.24,
+    "idx_ret_12w": 23.72,
+    "idx_rsi14": 75.4,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 40.44,
+    "price_days": 202,
+    "idx_rs_3m": 38.59,
     "idx_rs_up": 0,
     "breadth_pct": 100.0,
     "breadth_up": 0,
     "l0_state": null,
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 79.9,
+    "turn_score": 78.0,
     "companies": [
       {
         "ticker": "012510",
@@ -64,38 +64,38 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "watch",
     "timing_score": 72.0,
     "idx_trend_up": 1,
-    "idx_ret_4w": 9.85,
-    "idx_ret_12w": 2.77,
-    "idx_rsi14": 46.3,
+    "idx_ret_4w": 15.13,
+    "idx_ret_12w": 7.31,
+    "idx_rsi14": 38.2,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 16.23,
+    "price_days": 202,
+    "idx_rs_3m": 22.18,
     "idx_rs_up": 1,
     "breadth_pct": 100.0,
     "breadth_up": 1,
     "l0_state": null,
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 42.1,
+    "turn_score": 46.8,
     "companies": [
       {
         "ticker": "035900",
         "name": "JYP Ent.",
-        "last_close": 46350.0
+        "last_close": 47050.0
       },
       {
         "ticker": "041510",
         "name": "에스엠",
-        "last_close": 87100.0
+        "last_close": 91200.0
       },
       {
         "ticker": "352820",
         "name": "하이브",
-        "last_close": 170900.0
+        "last_close": 176000.0
       }
     ],
     "etfs": [
@@ -104,233 +104,6 @@
         "name": "TIGER 미디어컨텐츠"
       }
     ]
-  },
-  {
-    "level2_id": "S7_holding",
-    "level1_id": "S7",
-    "level2_name": "지주·복합기업",
-    "level1_name": "산업재",
-    "coverage": 2,
-    "signal_ok": true,
-    "cycle_phase": "관측부족",
-    "composite_score": 0.0,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": 0,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": 0.0,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
-    "timing_state": "관측부족",
-    "timing_score": 30.0,
-    "idx_trend_up": 0,
-    "idx_ret_4w": 15.68,
-    "idx_ret_12w": -7.75,
-    "idx_rsi14": 74.7,
-    "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 5.72,
-    "idx_rs_up": 1,
-    "breadth_pct": 100.0,
-    "breadth_up": 1,
-    "l0_state": null,
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 33.9,
-    "companies": [
-      {
-        "ticker": "003550",
-        "name": "LG",
-        "last_close": 104600.0
-      },
-      {
-        "ticker": "028260",
-        "name": "삼성물산",
-        "last_close": 316500.0
-      },
-      {
-        "ticker": "034730",
-        "name": "SK",
-        "last_close": 553000.0
-      }
-    ],
-    "etfs": []
-  },
-  {
-    "level2_id": "S7_machinery",
-    "level1_id": "S7",
-    "level2_name": "기계·로봇",
-    "level1_name": "산업재",
-    "coverage": 2,
-    "signal_ok": true,
-    "cycle_phase": "관측부족",
-    "composite_score": 0.0,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": 0,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": 0.0,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
-    "timing_state": "watch",
-    "timing_score": 67.0,
-    "idx_trend_up": 1,
-    "idx_ret_4w": 42.43,
-    "idx_ret_12w": 12.34,
-    "idx_rsi14": 61.7,
-    "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 25.81,
-    "idx_rs_up": 1,
-    "breadth_pct": 33.3,
-    "breadth_up": 1,
-    "l0_state": null,
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 30.0,
-    "companies": [
-      {
-        "ticker": "241560",
-        "name": "두산밥캣",
-        "last_close": 47850.0
-      },
-      {
-        "ticker": "277810",
-        "name": "레인보우로보틱스",
-        "last_close": 550000.0
-      },
-      {
-        "ticker": "454910",
-        "name": "두산로보틱스",
-        "last_close": 58900.0
-      }
-    ],
-    "etfs": [
-      {
-        "ticker": "408180",
-        "name": "KODEX K-로봇액티브"
-      }
-    ]
-  },
-  {
-    "level2_id": "S3_auto",
-    "level1_id": "S3",
-    "level2_name": "자동차·부품",
-    "level1_name": "경기소비재",
-    "coverage": 3,
-    "signal_ok": true,
-    "cycle_phase": "관측부족",
-    "composite_score": 0.3,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": 1,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": 0.0,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
-    "timing_state": "watch",
-    "timing_score": 81.5,
-    "idx_trend_up": 0,
-    "idx_ret_4w": 22.72,
-    "idx_ret_12w": -12.98,
-    "idx_rsi14": 74.2,
-    "idx_high_break": 1,
-    "price_days": 201,
-    "idx_rs_3m": 0.48,
-    "idx_rs_up": 1,
-    "breadth_pct": 75.0,
-    "breadth_up": 1,
-    "l0_state": "관측부족",
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 29.5,
-    "companies": [
-      {
-        "ticker": "000270",
-        "name": "기아",
-        "last_close": 104100.0
-      },
-      {
-        "ticker": "005380",
-        "name": "현대차",
-        "last_close": 320000.0
-      },
-      {
-        "ticker": "012330",
-        "name": "현대모비스",
-        "last_close": 448500.0
-      },
-      {
-        "ticker": "204320",
-        "name": "HL만도",
-        "last_close": 44400.0
-      }
-    ],
-    "etfs": [
-      {
-        "ticker": "091180",
-        "name": "KODEX 자동차"
-      }
-    ]
-  },
-  {
-    "level2_id": "S7_transport",
-    "level1_id": "S7",
-    "level2_name": "운송 (해운·항공·물류)",
-    "level1_name": "산업재",
-    "coverage": 2,
-    "signal_ok": true,
-    "cycle_phase": "관측부족",
-    "composite_score": 0.0,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": 0,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": 0.0,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
-    "timing_state": "hold",
-    "timing_score": 46.0,
-    "idx_trend_up": 1,
-    "idx_ret_4w": -1.89,
-    "idx_ret_12w": -3.55,
-    "idx_rsi14": 44.3,
-    "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 9.92,
-    "idx_rs_up": 0,
-    "breadth_pct": 33.3,
-    "breadth_up": 0,
-    "l0_state": null,
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 17.6,
-    "companies": [
-      {
-        "ticker": "000120",
-        "name": "CJ대한통운",
-        "last_close": 66700.0
-      },
-      {
-        "ticker": "003490",
-        "name": "대한항공",
-        "last_close": 29650.0
-      },
-      {
-        "ticker": "011200",
-        "name": "HMM",
-        "last_close": 23350.0
-      }
-    ],
-    "etfs": []
   },
   {
     "level2_id": "S8_chemicals",
@@ -349,38 +122,38 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
-    "timing_score": 19.0,
+    "timing_score": 24.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 15.0,
-    "idx_ret_12w": -4.79,
-    "idx_rsi14": 83.0,
+    "idx_ret_4w": 19.11,
+    "idx_ret_12w": -7.31,
+    "idx_rsi14": 82.0,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 8.67,
+    "price_days": 202,
+    "idx_rs_3m": 7.56,
     "idx_rs_up": 1,
-    "breadth_pct": 33.3,
+    "breadth_pct": 66.7,
     "breadth_up": 1,
     "l0_state": "관측부족",
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 16.6,
+    "turn_score": 25.5,
     "companies": [
       {
         "ticker": "011170",
         "name": "롯데케미칼",
-        "last_close": 52300.0
+        "last_close": 56100.0
       },
       {
         "ticker": "011780",
         "name": "금호석유",
-        "last_close": 102400.0
+        "last_close": 102600.0
       },
       {
         "ticker": "051910",
         "name": "LG화학",
-        "last_close": 268500.0
+        "last_close": 263500.0
       }
     ],
     "etfs": [
@@ -391,10 +164,10 @@
     ]
   },
   {
-    "level2_id": "S1_battery",
-    "level1_id": "S1",
-    "level2_name": "2차전지",
-    "level1_name": "IT·테크",
+    "level2_id": "S3_auto",
+    "level1_id": "S3",
+    "level2_name": "자동차·부품",
+    "level1_name": "경기소비재",
     "coverage": 3,
     "signal_ok": true,
     "cycle_phase": "관측부족",
@@ -407,60 +180,263 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
-    "timing_score": 21.0,
+    "timing_score": 24.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 5.5,
-    "idx_ret_12w": -7.41,
-    "idx_rsi14": 65.7,
+    "idx_ret_4w": 25.14,
+    "idx_ret_12w": -11.66,
+    "idx_rsi14": 76.2,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 6.05,
-    "idx_rs_up": 0,
-    "breadth_pct": 40.0,
+    "price_days": 202,
+    "idx_rs_3m": 3.21,
+    "idx_rs_up": 1,
+    "breadth_pct": 75.0,
     "breadth_up": 1,
     "l0_state": "관측부족",
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 16.5,
+    "turn_score": 24.6,
     "companies": [
       {
-        "ticker": "003670",
-        "name": "포스코퓨처엠",
-        "last_close": 176800.0
+        "ticker": "000270",
+        "name": "기아",
+        "last_close": 105700.0
       },
       {
-        "ticker": "006400",
-        "name": "삼성SDI",
-        "last_close": 471000.0
+        "ticker": "005380",
+        "name": "현대차",
+        "last_close": 312000.0
       },
       {
-        "ticker": "066970",
-        "name": "엘앤에프",
-        "last_close": 73500.0
+        "ticker": "012330",
+        "name": "현대모비스",
+        "last_close": 443500.0
       },
       {
-        "ticker": "247540",
-        "name": "에코프로비엠",
-        "last_close": 100500.0
-      },
-      {
-        "ticker": "373220",
-        "name": "LG에너지솔루션",
-        "last_close": 353500.0
+        "ticker": "204320",
+        "name": "HL만도",
+        "last_close": 45150.0
       }
     ],
     "etfs": [
       {
-        "ticker": "305540",
-        "name": "TIGER 2차전지테마"
-      },
-      {
-        "ticker": "305720",
-        "name": "KODEX 2차전지산업"
+        "ticker": "091180",
+        "name": "KODEX 자동차"
       }
     ]
+  },
+  {
+    "level2_id": "S7_machinery",
+    "level1_id": "S7",
+    "level2_name": "기계·로봇",
+    "level1_name": "산업재",
+    "coverage": 2,
+    "signal_ok": true,
+    "cycle_phase": "관측부족",
+    "composite_score": 0.0,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": 0,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": 0.0,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": "2026-12-23",
+    "timing_state": "watch",
+    "timing_score": 67.0,
+    "idx_trend_up": 1,
+    "idx_ret_4w": 41.84,
+    "idx_ret_12w": 2.63,
+    "idx_rsi14": 54.5,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": 17.5,
+    "idx_rs_up": 1,
+    "breadth_pct": 33.3,
+    "breadth_up": 1,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 23.5,
+    "companies": [
+      {
+        "ticker": "241560",
+        "name": "두산밥캣",
+        "last_close": 47250.0
+      },
+      {
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "last_close": 518000.0
+      },
+      {
+        "ticker": "454910",
+        "name": "두산로보틱스",
+        "last_close": 56700.0
+      }
+    ],
+    "etfs": [
+      {
+        "ticker": "408180",
+        "name": "KODEX K-로봇액티브"
+      }
+    ]
+  },
+  {
+    "level2_id": "S10_utility",
+    "level1_id": "S10",
+    "level2_name": "전력·가스 유틸리티",
+    "level1_name": "유틸리티",
+    "coverage": 1,
+    "signal_ok": false,
+    "cycle_phase": "관측부족",
+    "composite_score": null,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": null,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": null,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": null,
+    "timing_state": "관측부족",
+    "timing_score": 21.0,
+    "idx_trend_up": 0,
+    "idx_ret_4w": 0.48,
+    "idx_ret_12w": -10.8,
+    "idx_rsi14": 60.2,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": 4.08,
+    "idx_rs_up": 0,
+    "breadth_pct": 50.0,
+    "breadth_up": 0,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 23.4,
+    "companies": [
+      {
+        "ticker": "015760",
+        "name": "한국전력",
+        "last_close": 26300.0
+      },
+      {
+        "ticker": "036460",
+        "name": "한국가스공사",
+        "last_close": 36900.0
+      }
+    ],
+    "etfs": []
+  },
+  {
+    "level2_id": "S7_holding",
+    "level1_id": "S7",
+    "level2_name": "지주·복합기업",
+    "level1_name": "산업재",
+    "coverage": 2,
+    "signal_ok": true,
+    "cycle_phase": "관측부족",
+    "composite_score": 0.0,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": 0,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": 0.0,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": "2026-12-23",
+    "timing_state": "관측부족",
+    "timing_score": 30.0,
+    "idx_trend_up": 0,
+    "idx_ret_4w": 15.67,
+    "idx_ret_12w": -10.23,
+    "idx_rsi14": 68.4,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": 4.64,
+    "idx_rs_up": 1,
+    "breadth_pct": 66.7,
+    "breadth_up": 1,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 23.3,
+    "companies": [
+      {
+        "ticker": "003550",
+        "name": "LG",
+        "last_close": 104000.0
+      },
+      {
+        "ticker": "028260",
+        "name": "삼성물산",
+        "last_close": 311000.0
+      },
+      {
+        "ticker": "034730",
+        "name": "SK",
+        "last_close": 524000.0
+      }
+    ],
+    "etfs": []
+  },
+  {
+    "level2_id": "S7_transport",
+    "level1_id": "S7",
+    "level2_name": "운송 (해운·항공·물류)",
+    "level1_name": "산업재",
+    "coverage": 2,
+    "signal_ok": true,
+    "cycle_phase": "관측부족",
+    "composite_score": 0.0,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": 0,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": 0.0,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": "2026-12-23",
+    "timing_state": "hold",
+    "timing_score": 46.0,
+    "idx_trend_up": 1,
+    "idx_ret_4w": -0.33,
+    "idx_ret_12w": -1.34,
+    "idx_rsi14": 49.1,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": 13.53,
+    "idx_rs_up": 0,
+    "breadth_pct": 33.3,
+    "breadth_up": 0,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 20.4,
+    "companies": [
+      {
+        "ticker": "000120",
+        "name": "CJ대한통운",
+        "last_close": 68000.0
+      },
+      {
+        "ticker": "003490",
+        "name": "대한항공",
+        "last_close": 29650.0
+      },
+      {
+        "ticker": "011200",
+        "name": "HMM",
+        "last_close": 23650.0
+      }
+    ],
+    "etfs": []
   },
   {
     "level2_id": "S6_insurance",
@@ -479,43 +455,43 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 25.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 7.47,
-    "idx_ret_12w": -11.78,
-    "idx_rsi14": 68.6,
+    "idx_ret_4w": 11.66,
+    "idx_ret_12w": -11.96,
+    "idx_rsi14": 67.2,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 1.68,
+    "price_days": 202,
+    "idx_rs_3m": 2.91,
     "idx_rs_up": 1,
     "breadth_pct": 50.0,
     "breadth_up": 1,
     "l0_state": null,
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 16.0,
+    "turn_score": 17.0,
     "companies": [
       {
         "ticker": "000810",
         "name": "삼성화재",
-        "last_close": 585000.0
+        "last_close": 583000.0
       },
       {
         "ticker": "001450",
         "name": "현대해상",
-        "last_close": 45250.0
+        "last_close": 44850.0
       },
       {
         "ticker": "005830",
         "name": "DB손해보험",
-        "last_close": 167800.0
+        "last_close": 170900.0
       },
       {
         "ticker": "032830",
         "name": "삼성생명",
-        "last_close": 285000.0
+        "last_close": 277000.0
       }
     ],
     "etfs": [
@@ -542,19 +518,19 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -3.34,
-    "idx_ret_12w": -37.94,
-    "idx_rsi14": 34.4,
+    "idx_ret_4w": -5.68,
+    "idx_ret_12w": -38.1,
+    "idx_rsi14": 31.8,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -24.48,
+    "price_days": 202,
+    "idx_rs_3m": -23.22,
     "idx_rs_up": 0,
     "breadth_pct": 50.0,
-    "breadth_up": 1,
+    "breadth_up": 0,
     "l0_state": null,
     "l0_score": null,
     "l0_detail": null,
@@ -563,31 +539,31 @@
       {
         "ticker": "145720",
         "name": "덴티움",
-        "last_close": 44400.0
+        "last_close": 44450.0
       },
       {
         "ticker": "214150",
         "name": "클래시스",
-        "last_close": 26200.0
+        "last_close": 25350.0
       },
       {
         "ticker": "214450",
         "name": "파마리서치",
-        "last_close": 232500.0
+        "last_close": 228000.0
       },
       {
         "ticker": "328130",
         "name": "루닛",
-        "last_close": 19730.0
+        "last_close": 18500.0
       }
     ],
     "etfs": []
   },
   {
-    "level2_id": "S6_securities",
-    "level1_id": "S6",
-    "level2_name": "증권",
-    "level1_name": "금융",
+    "level2_id": "S8_steel",
+    "level1_id": "S8",
+    "level2_name": "철강·비철금속",
+    "level1_name": "소재",
     "coverage": 2,
     "signal_ok": true,
     "cycle_phase": "관측부족",
@@ -600,49 +576,121 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
-    "timing_score": 20.0,
+    "timing_score": 10.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 20.82,
-    "idx_ret_12w": -15.07,
-    "idx_rsi14": 67.3,
+    "idx_ret_4w": 16.68,
+    "idx_ret_12w": -26.42,
+    "idx_rsi14": 79.6,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -1.61,
-    "idx_rs_up": 1,
+    "price_days": 202,
+    "idx_rs_3m": -11.55,
+    "idx_rs_up": 0,
     "breadth_pct": 50.0,
     "breadth_up": 1,
-    "l0_state": null,
+    "l0_state": "관측부족",
     "l0_score": null,
     "l0_detail": null,
     "turn_score": 14.7,
     "companies": [
       {
-        "ticker": "006800",
-        "name": "미래에셋증권",
-        "last_close": 26000.0
+        "ticker": "004020",
+        "name": "현대제철",
+        "last_close": 31150.0
       },
       {
-        "ticker": "016360",
-        "name": "삼성증권",
-        "last_close": 80900.0
+        "ticker": "005490",
+        "name": "POSCO홀딩스",
+        "last_close": 273000.0
       },
       {
-        "ticker": "039490",
-        "name": "키움증권",
-        "last_close": 252000.0
+        "ticker": "010130",
+        "name": "고려아연",
+        "last_close": 985000.0
       },
       {
-        "ticker": "071050",
-        "name": "한국금융지주",
-        "last_close": 146000.0
+        "ticker": "103140",
+        "name": "풍산",
+        "last_close": 54300.0
       }
     ],
     "etfs": [
       {
-        "ticker": "140570",
-        "name": "KODEX 증권"
+        "ticker": "117700",
+        "name": "KODEX 철강"
+      }
+    ]
+  },
+  {
+    "level2_id": "S5_pharma",
+    "level1_id": "S5",
+    "level2_name": "제약·바이오",
+    "level1_name": "건강관리",
+    "coverage": 3,
+    "signal_ok": true,
+    "cycle_phase": "관측부족",
+    "composite_score": 0.0,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": 0,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": 0.0,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": "2026-12-23",
+    "timing_state": "관측부족",
+    "timing_score": 21.0,
+    "idx_trend_up": 0,
+    "idx_ret_4w": 0.44,
+    "idx_ret_12w": -13.33,
+    "idx_rsi14": 53.8,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": 1.54,
+    "idx_rs_up": 0,
+    "breadth_pct": 40.0,
+    "breadth_up": 0,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 13.0,
+    "companies": [
+      {
+        "ticker": "000100",
+        "name": "유한양행",
+        "last_close": 75600.0
+      },
+      {
+        "ticker": "068270",
+        "name": "셀트리온",
+        "last_close": 213500.0
+      },
+      {
+        "ticker": "128940",
+        "name": "한미약품",
+        "last_close": 446500.0
+      },
+      {
+        "ticker": "196170",
+        "name": "알테오젠",
+        "last_close": 180100.0
+      },
+      {
+        "ticker": "207940",
+        "name": "삼성바이오로직스",
+        "last_close": 1410000.0
+      }
+    ],
+    "etfs": [
+      {
+        "ticker": "228820",
+        "name": "TIGER 헬스케어"
+      },
+      {
+        "ticker": "244580",
+        "name": "KODEX 바이오"
       }
     ]
   },
@@ -663,16 +711,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -9.04,
-    "idx_ret_12w": -21.97,
-    "idx_rsi14": 18.0,
+    "idx_ret_4w": -8.74,
+    "idx_ret_12w": -20.23,
+    "idx_rsi14": 12.6,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -8.5,
+    "price_days": 202,
+    "idx_rs_3m": -5.36,
     "idx_rs_up": 0,
     "breadth_pct": 40.0,
     "breadth_up": 0,
@@ -684,91 +732,33 @@
       {
         "ticker": "003230",
         "name": "삼양식품",
-        "last_close": 1124000.0
+        "last_close": 1110000.0
       },
       {
         "ticker": "004370",
         "name": "농심",
-        "last_close": 337500.0
+        "last_close": 342500.0
       },
       {
         "ticker": "033780",
         "name": "KT&G",
-        "last_close": 160200.0
+        "last_close": 159000.0
       },
       {
         "ticker": "097950",
         "name": "CJ제일제당",
-        "last_close": 182100.0
+        "last_close": 183400.0
       },
       {
         "ticker": "271560",
         "name": "오리온",
-        "last_close": 115000.0
+        "last_close": 114800.0
       }
     ],
     "etfs": [
       {
         "ticker": "228790",
         "name": "TIGER 음식료"
-      }
-    ]
-  },
-  {
-    "level2_id": "S1_hardware",
-    "level1_id": "S1",
-    "level2_name": "IT하드웨어·전자부품",
-    "level1_name": "IT·테크",
-    "coverage": 2,
-    "signal_ok": true,
-    "cycle_phase": "관측부족",
-    "composite_score": 0.0,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": 0,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": 0.0,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
-    "timing_state": "관측부족",
-    "timing_score": 20.0,
-    "idx_trend_up": 0,
-    "idx_ret_4w": 27.72,
-    "idx_ret_12w": -28.36,
-    "idx_rsi14": 71.2,
-    "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -14.89,
-    "idx_rs_up": 1,
-    "breadth_pct": 33.3,
-    "breadth_up": 1,
-    "l0_state": null,
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 9.8,
-    "companies": [
-      {
-        "ticker": "009150",
-        "name": "삼성전기",
-        "last_close": 1002000.0
-      },
-      {
-        "ticker": "011070",
-        "name": "LG이노텍",
-        "last_close": 342500.0
-      },
-      {
-        "ticker": "066570",
-        "name": "LG전자",
-        "last_close": 169700.0
-      }
-    ],
-    "etfs": [
-      {
-        "ticker": "139260",
-        "name": "TIGER 200 IT"
       }
     ]
   },
@@ -789,38 +779,38 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
-    "timing_score": 16.0,
+    "timing_score": 21.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 3.29,
-    "idx_ret_12w": -16.77,
-    "idx_rsi14": 33.9,
+    "idx_ret_4w": 1.62,
+    "idx_ret_12w": -14.62,
+    "idx_rsi14": 35.5,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -3.3,
+    "price_days": 202,
+    "idx_rs_3m": 0.25,
     "idx_rs_up": 0,
     "breadth_pct": 33.3,
     "breadth_up": 1,
     "l0_state": null,
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 9.8,
+    "turn_score": 10.0,
     "companies": [
       {
         "ticker": "044820",
         "name": "코스맥스",
-        "last_close": 27950.0
+        "last_close": 28700.0
       },
       {
         "ticker": "051900",
         "name": "LG생활건강",
-        "last_close": 236000.0
+        "last_close": 233000.0
       },
       {
         "ticker": "090430",
         "name": "아모레퍼시픽",
-        "last_close": 134900.0
+        "last_close": 136000.0
       },
       {
         "ticker": "257390",
@@ -852,16 +842,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 10.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 2.11,
-    "idx_ret_12w": -18.34,
-    "idx_rsi14": 77.5,
+    "idx_ret_4w": 5.93,
+    "idx_ret_12w": -19.04,
+    "idx_rsi14": 76.6,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -4.87,
+    "price_days": 202,
+    "idx_rs_3m": -4.17,
     "idx_rs_up": 0,
     "breadth_pct": 33.3,
     "breadth_up": 0,
@@ -873,23 +863,86 @@
       {
         "ticker": "000720",
         "name": "현대건설",
-        "last_close": 84300.0
+        "last_close": 83900.0
       },
       {
         "ticker": "028050",
         "name": "삼성E&A",
-        "last_close": 72200.0
+        "last_close": 71300.0
       },
       {
         "ticker": "375500",
         "name": "DL이앤씨",
-        "last_close": 49250.0
+        "last_close": 50200.0
       }
     ],
     "etfs": [
       {
         "ticker": "091220",
         "name": "KODEX 건설"
+      }
+    ]
+  },
+  {
+    "level2_id": "S6_securities",
+    "level1_id": "S6",
+    "level2_name": "증권",
+    "level1_name": "금융",
+    "coverage": 2,
+    "signal_ok": true,
+    "cycle_phase": "관측부족",
+    "composite_score": 0.0,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": 0,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": 0.0,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": "2026-12-23",
+    "timing_state": "관측부족",
+    "timing_score": 20.0,
+    "idx_trend_up": 0,
+    "idx_ret_4w": 22.18,
+    "idx_ret_12w": -16.04,
+    "idx_rsi14": 64.0,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": -1.17,
+    "idx_rs_up": 1,
+    "breadth_pct": 25.0,
+    "breadth_up": 1,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 7.4,
+    "companies": [
+      {
+        "ticker": "006800",
+        "name": "미래에셋증권",
+        "last_close": 25100.0
+      },
+      {
+        "ticker": "016360",
+        "name": "삼성증권",
+        "last_close": 80000.0
+      },
+      {
+        "ticker": "039490",
+        "name": "키움증권",
+        "last_close": 251000.0
+      },
+      {
+        "ticker": "071050",
+        "name": "한국금융지주",
+        "last_close": 143700.0
+      }
+    ],
+    "etfs": [
+      {
+        "ticker": "140570",
+        "name": "KODEX 증권"
       }
     ]
   },
@@ -910,16 +963,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 20.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 31.22,
-    "idx_ret_12w": -20.89,
-    "idx_rsi14": 71.3,
+    "idx_ret_4w": 35.78,
+    "idx_ret_12w": -30.09,
+    "idx_rsi14": 68.2,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -7.42,
+    "price_days": 202,
+    "idx_rs_3m": -15.22,
     "idx_rs_up": 1,
     "breadth_pct": 25.0,
     "breadth_up": 1,
@@ -931,91 +984,28 @@
       {
         "ticker": "001440",
         "name": "대한전선",
-        "last_close": 21250.0
+        "last_close": 20400.0
       },
       {
         "ticker": "010120",
         "name": "LS ELECTRIC",
-        "last_close": 157200.0
+        "last_close": 151400.0
       },
       {
         "ticker": "267260",
         "name": "HD현대일렉트릭",
-        "last_close": 572000.0
+        "last_close": 547000.0
       },
       {
         "ticker": "298040",
         "name": "효성중공업",
-        "last_close": 2224000.0
+        "last_close": 2182000.0
       }
     ],
     "etfs": [
       {
         "ticker": "455850",
         "name": "KODEX AI전력핵심설비"
-      }
-    ]
-  },
-  {
-    "level2_id": "S8_steel",
-    "level1_id": "S8",
-    "level2_name": "철강·비철금속",
-    "level1_name": "소재",
-    "coverage": 2,
-    "signal_ok": true,
-    "cycle_phase": "관측부족",
-    "composite_score": 0.0,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": 0,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": 0.0,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
-    "timing_state": "관측부족",
-    "timing_score": 10.0,
-    "idx_trend_up": 0,
-    "idx_ret_4w": 10.92,
-    "idx_ret_12w": -26.07,
-    "idx_rsi14": 80.4,
-    "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -12.6,
-    "idx_rs_up": 0,
-    "breadth_pct": 25.0,
-    "breadth_up": 1,
-    "l0_state": "관측부족",
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 7.4,
-    "companies": [
-      {
-        "ticker": "004020",
-        "name": "현대제철",
-        "last_close": 30250.0
-      },
-      {
-        "ticker": "005490",
-        "name": "POSCO홀딩스",
-        "last_close": 275000.0
-      },
-      {
-        "ticker": "010130",
-        "name": "고려아연",
-        "last_close": 981000.0
-      },
-      {
-        "ticker": "103140",
-        "name": "풍산",
-        "last_close": 53500.0
-      }
-    ],
-    "etfs": [
-      {
-        "ticker": "117700",
-        "name": "KODEX 철강"
       }
     ]
   },
@@ -1036,16 +1026,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "watch",
     "timing_score": 67.5,
     "idx_trend_up": 0,
-    "idx_ret_4w": 6.96,
-    "idx_ret_12w": -34.63,
-    "idx_rsi14": 74.0,
+    "idx_ret_4w": 12.61,
+    "idx_ret_12w": -34.81,
+    "idx_rsi14": 73.5,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -21.17,
+    "price_days": 202,
+    "idx_rs_3m": -19.93,
     "idx_rs_up": 1,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1057,22 +1047,22 @@
       {
         "ticker": "009540",
         "name": "HD한국조선해양",
-        "last_close": 263500.0
+        "last_close": 267000.0
       },
       {
         "ticker": "010140",
         "name": "삼성중공업",
-        "last_close": 16060.0
+        "last_close": 15950.0
       },
       {
         "ticker": "042660",
         "name": "한화오션",
-        "last_close": 52300.0
+        "last_close": 51600.0
       },
       {
         "ticker": "329180",
         "name": "HD현대중공업",
-        "last_close": 278000.0
+        "last_close": 279000.0
       }
     ],
     "etfs": [
@@ -1083,10 +1073,10 @@
     ]
   },
   {
-    "level2_id": "S5_pharma",
-    "level1_id": "S5",
-    "level2_name": "제약·바이오",
-    "level1_name": "건강관리",
+    "level2_id": "S1_battery",
+    "level1_id": "S1",
+    "level2_name": "2차전지",
+    "level1_name": "IT·테크",
     "coverage": 3,
     "signal_ok": true,
     "cycle_phase": "관측부족",
@@ -1099,108 +1089,60 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
-    "timing_score": 12.0,
+    "timing_score": 16.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -1.47,
-    "idx_ret_12w": -15.8,
-    "idx_rsi14": 51.5,
+    "idx_ret_4w": 5.24,
+    "idx_ret_12w": -18.07,
+    "idx_rsi14": 58.2,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -2.34,
+    "price_days": 202,
+    "idx_rs_3m": -3.2,
     "idx_rs_up": 0,
-    "breadth_pct": 20.0,
+    "breadth_pct": 0.0,
     "breadth_up": 0,
-    "l0_state": null,
+    "l0_state": "관측부족",
     "l0_score": null,
     "l0_detail": null,
-    "turn_score": 5.9,
+    "turn_score": 0.0,
     "companies": [
       {
-        "ticker": "000100",
-        "name": "유한양행",
-        "last_close": 75500.0
+        "ticker": "003670",
+        "name": "포스코퓨처엠",
+        "last_close": 172900.0
       },
       {
-        "ticker": "068270",
-        "name": "셀트리온",
-        "last_close": 207500.0
+        "ticker": "006400",
+        "name": "삼성SDI",
+        "last_close": 438000.0
       },
       {
-        "ticker": "128940",
-        "name": "한미약품",
-        "last_close": 453500.0
+        "ticker": "066970",
+        "name": "엘앤에프",
+        "last_close": 69900.0
       },
       {
-        "ticker": "196170",
-        "name": "알테오젠",
-        "last_close": 183200.0
+        "ticker": "247540",
+        "name": "에코프로비엠",
+        "last_close": 95700.0
       },
       {
-        "ticker": "207940",
-        "name": "삼성바이오로직스",
-        "last_close": 1371000.0
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
+        "last_close": 347000.0
       }
     ],
     "etfs": [
       {
-        "ticker": "228820",
-        "name": "TIGER 헬스케어"
+        "ticker": "305540",
+        "name": "TIGER 2차전지테마"
       },
       {
-        "ticker": "244580",
-        "name": "KODEX 바이오"
+        "ticker": "305720",
+        "name": "KODEX 2차전지산업"
       }
     ]
-  },
-  {
-    "level2_id": "S10_utility",
-    "level1_id": "S10",
-    "level2_name": "전력·가스 유틸리티",
-    "level1_name": "유틸리티",
-    "coverage": 1,
-    "signal_ok": false,
-    "cycle_phase": "관측부족",
-    "composite_score": null,
-    "conf_breadth": null,
-    "conf_magnitude": null,
-    "upside_gap": null,
-    "lead_first_turn": null,
-    "lead_accel": null,
-    "phase_confidence": null,
-    "n_reports_signal": 0,
-    "n_reports_4w": 0,
-    "calc_date": null,
-    "timing_state": "관측부족",
-    "timing_score": 17.0,
-    "idx_trend_up": 0,
-    "idx_ret_4w": -2.31,
-    "idx_ret_12w": -11.96,
-    "idx_rsi14": 61.8,
-    "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": 1.5,
-    "idx_rs_up": 0,
-    "breadth_pct": 0.0,
-    "breadth_up": 0,
-    "l0_state": null,
-    "l0_score": null,
-    "l0_detail": null,
-    "turn_score": 1.5,
-    "companies": [
-      {
-        "ticker": "015760",
-        "name": "한국전력",
-        "last_close": 27150.0
-      },
-      {
-        "ticker": "036460",
-        "name": "한국가스공사",
-        "last_close": 36150.0
-      }
-    ],
-    "etfs": []
   },
   {
     "level2_id": "S1_display",
@@ -1223,12 +1165,12 @@
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -3.31,
-    "idx_ret_12w": -36.49,
-    "idx_rsi14": 59.2,
+    "idx_ret_4w": -3.59,
+    "idx_ret_12w": -39.22,
+    "idx_rsi14": 53.4,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -23.02,
+    "price_days": 202,
+    "idx_rs_3m": -24.35,
     "idx_rs_up": 0,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1240,15 +1182,73 @@
       {
         "ticker": "034220",
         "name": "LG디스플레이",
-        "last_close": 7090.0
+        "last_close": 6900.0
       },
       {
         "ticker": "213420",
         "name": "덕산네오룩스",
-        "last_close": 19230.0
+        "last_close": 18590.0
       }
     ],
     "etfs": []
+  },
+  {
+    "level2_id": "S1_hardware",
+    "level1_id": "S1",
+    "level2_name": "IT하드웨어·전자부품",
+    "level1_name": "IT·테크",
+    "coverage": 2,
+    "signal_ok": true,
+    "cycle_phase": "관측부족",
+    "composite_score": 0.0,
+    "conf_breadth": null,
+    "conf_magnitude": null,
+    "upside_gap": 0,
+    "lead_first_turn": null,
+    "lead_accel": null,
+    "phase_confidence": 0.0,
+    "n_reports_signal": 0,
+    "n_reports_4w": 0,
+    "calc_date": "2026-12-23",
+    "timing_state": "관측부족",
+    "timing_score": 20.0,
+    "idx_trend_up": 0,
+    "idx_ret_4w": 25.11,
+    "idx_ret_12w": -34.41,
+    "idx_rsi14": 63.7,
+    "idx_high_break": 0,
+    "price_days": 202,
+    "idx_rs_3m": -19.54,
+    "idx_rs_up": 1,
+    "breadth_pct": 0.0,
+    "breadth_up": 0,
+    "l0_state": null,
+    "l0_score": null,
+    "l0_detail": null,
+    "turn_score": 0.0,
+    "companies": [
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "last_close": 931000.0
+      },
+      {
+        "ticker": "011070",
+        "name": "LG이노텍",
+        "last_close": 333000.0
+      },
+      {
+        "ticker": "066570",
+        "name": "LG전자",
+        "last_close": 166100.0
+      }
+    ],
+    "etfs": [
+      {
+        "ticker": "139260",
+        "name": "TIGER 200 IT"
+      }
+    ]
   },
   {
     "level2_id": "S1_semilarge",
@@ -1267,16 +1267,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 20.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 9.15,
-    "idx_ret_12w": -26.48,
-    "idx_rsi14": 65.0,
+    "idx_ret_4w": 4.48,
+    "idx_ret_12w": -32.48,
+    "idx_rsi14": 56.9,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -13.02,
+    "price_days": 202,
+    "idx_rs_3m": -17.61,
     "idx_rs_up": 1,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1288,12 +1288,12 @@
       {
         "ticker": "000660",
         "name": "SK하이닉스",
-        "last_close": 1247000.0
+        "last_close": 1170000.0
       },
       {
         "ticker": "005930",
         "name": "삼성전자",
-        "last_close": 186200.0
+        "last_close": 177600.0
       }
     ],
     "etfs": [
@@ -1324,16 +1324,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -1.56,
-    "idx_ret_12w": -19.34,
-    "idx_rsi14": 60.8,
+    "idx_ret_4w": -1.47,
+    "idx_ret_12w": -26.13,
+    "idx_rsi14": 52.4,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -5.88,
+    "price_days": 202,
+    "idx_rs_3m": -11.25,
     "idx_rs_up": 0,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1345,27 +1345,27 @@
       {
         "ticker": "036930",
         "name": "주성엔지니어링",
-        "last_close": 156900.0
+        "last_close": 142900.0
       },
       {
         "ticker": "042700",
         "name": "한미반도체",
-        "last_close": 179600.0
+        "last_close": 166900.0
       },
       {
         "ticker": "058470",
         "name": "리노공업",
-        "last_close": 55300.0
+        "last_close": 52600.0
       },
       {
         "ticker": "357780",
         "name": "솔브레인",
-        "last_close": 239500.0
+        "last_close": 230500.0
       },
       {
         "ticker": "403870",
         "name": "HPSP",
-        "last_close": 44450.0
+        "last_close": 41900.0
       }
     ],
     "etfs": [
@@ -1392,17 +1392,17 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
-    "timing_score": 12.0,
+    "timing_score": 20.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -2.57,
-    "idx_ret_12w": -18.33,
-    "idx_rsi14": 42.6,
+    "idx_ret_4w": 1.93,
+    "idx_ret_12w": -15.41,
+    "idx_rsi14": 32.6,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -4.86,
-    "idx_rs_up": 0,
+    "price_days": 202,
+    "idx_rs_3m": -0.54,
+    "idx_rs_up": 1,
     "breadth_pct": 0.0,
     "breadth_up": 0,
     "l0_state": null,
@@ -1418,7 +1418,7 @@
       {
         "ticker": "259960",
         "name": "크래프톤",
-        "last_close": 192200.0
+        "last_close": 195300.0
       }
     ],
     "etfs": [
@@ -1445,16 +1445,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -8.08,
-    "idx_ret_12w": -26.74,
-    "idx_rsi14": 51.2,
+    "idx_ret_4w": -7.44,
+    "idx_ret_12w": -26.63,
+    "idx_rsi14": 45.0,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -13.28,
+    "price_days": 202,
+    "idx_rs_3m": -11.76,
     "idx_rs_up": 0,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1466,12 +1466,12 @@
       {
         "ticker": "035420",
         "name": "NAVER",
-        "last_close": 157300.0
+        "last_close": 154900.0
       },
       {
         "ticker": "035720",
         "name": "카카오",
-        "last_close": 30500.0
+        "last_close": 30350.0
       }
     ],
     "etfs": [
@@ -1498,16 +1498,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -11.15,
-    "idx_ret_12w": -19.67,
-    "idx_rsi14": 70.6,
+    "idx_ret_4w": -10.43,
+    "idx_ret_12w": -20.23,
+    "idx_rsi14": 73.9,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -6.21,
+    "price_days": 202,
+    "idx_rs_3m": -5.36,
     "idx_rs_up": 0,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1519,17 +1519,17 @@
       {
         "ticker": "017670",
         "name": "SK텔레콤",
-        "last_close": 73600.0
+        "last_close": 72300.0
       },
       {
         "ticker": "030200",
         "name": "KT",
-        "last_close": 46550.0
+        "last_close": 46850.0
       },
       {
         "ticker": "032640",
         "name": "LG유플러스",
-        "last_close": 14640.0
+        "last_close": 14650.0
       }
     ],
     "etfs": []
@@ -1551,16 +1551,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 20.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 1.95,
-    "idx_ret_12w": -33.42,
-    "idx_rsi14": 45.6,
+    "idx_ret_4w": 2.57,
+    "idx_ret_12w": -29.91,
+    "idx_rsi14": 50.7,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -19.95,
+    "price_days": 202,
+    "idx_rs_3m": -15.04,
     "idx_rs_up": 1,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1572,17 +1572,17 @@
       {
         "ticker": "004170",
         "name": "신세계",
-        "last_close": 261500.0
+        "last_close": 278500.0
       },
       {
         "ticker": "023530",
         "name": "롯데쇼핑",
-        "last_close": 71600.0
+        "last_close": 74000.0
       },
       {
         "ticker": "139480",
         "name": "이마트",
-        "last_close": 69200.0
+        "last_close": 70200.0
       }
     ],
     "etfs": []
@@ -1604,16 +1604,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -11.95,
-    "idx_ret_12w": -17.49,
-    "idx_rsi14": 39.3,
+    "idx_ret_4w": -9.02,
+    "idx_ret_12w": -17.88,
+    "idx_rsi14": 42.1,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -4.03,
+    "price_days": 202,
+    "idx_rs_3m": -3.01,
     "idx_rs_up": 0,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1625,22 +1625,22 @@
       {
         "ticker": "055550",
         "name": "신한지주",
-        "last_close": 83600.0
+        "last_close": 83800.0
       },
       {
         "ticker": "086790",
         "name": "하나금융지주",
-        "last_close": 110400.0
+        "last_close": 110600.0
       },
       {
         "ticker": "105560",
         "name": "KB금융",
-        "last_close": 139800.0
+        "last_close": 140400.0
       },
       {
         "ticker": "316140",
         "name": "우리금융지주",
-        "last_close": 29400.0
+        "last_close": 29350.0
       }
     ],
     "etfs": [
@@ -1667,16 +1667,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 20.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": 9.37,
-    "idx_ret_12w": -37.45,
-    "idx_rsi14": 60.6,
+    "idx_ret_4w": 16.56,
+    "idx_ret_12w": -38.66,
+    "idx_rsi14": 62.0,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -23.98,
+    "price_days": 202,
+    "idx_rs_3m": -23.79,
     "idx_rs_up": 1,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1688,22 +1688,22 @@
       {
         "ticker": "012450",
         "name": "한화에어로스페이스",
-        "last_close": 700000.0
+        "last_close": 726000.0
       },
       {
         "ticker": "047810",
         "name": "한국항공우주",
-        "last_close": 100200.0
+        "last_close": 106500.0
       },
       {
         "ticker": "064350",
         "name": "현대로템",
-        "last_close": 70300.0
+        "last_close": 71300.0
       },
       {
         "ticker": "079550",
         "name": "LIG넥스원",
-        "last_close": 421500.0
+        "last_close": 428000.0
       }
     ],
     "etfs": [
@@ -1730,16 +1730,16 @@
     "phase_confidence": 0.0,
     "n_reports_signal": 0,
     "n_reports_4w": 0,
-    "calc_date": "2026-12-22",
+    "calc_date": "2026-12-23",
     "timing_state": "관측부족",
     "timing_score": 12.0,
     "idx_trend_up": 0,
-    "idx_ret_4w": -12.53,
-    "idx_ret_12w": -31.82,
-    "idx_rsi14": 53.2,
+    "idx_ret_4w": -11.27,
+    "idx_ret_12w": -31.43,
+    "idx_rsi14": 47.1,
     "idx_high_break": 0,
-    "price_days": 201,
-    "idx_rs_3m": -18.36,
+    "price_days": 202,
+    "idx_rs_3m": -16.56,
     "idx_rs_up": 0,
     "breadth_pct": 0.0,
     "breadth_up": 0,
@@ -1751,17 +1751,17 @@
       {
         "ticker": "010950",
         "name": "S-Oil",
-        "last_close": 94800.0
+        "last_close": 93400.0
       },
       {
         "ticker": "078930",
         "name": "GS",
-        "last_close": 70600.0
+        "last_close": 69400.0
       },
       {
         "ticker": "096770",
         "name": "SK이노베이션",
-        "last_close": 93600.0
+        "last_close": 92200.0
       }
     ],
     "etfs": []
