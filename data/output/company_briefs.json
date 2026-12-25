@@ -9,8 +9,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 27100.0,
-    "ret_1m": 8.8,
+    "close": 27350.0,
+    "ret_1m": 9.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -76,8 +76,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 37350.0,
-    "ret_1m": 6.0,
+    "close": 37550.0,
+    "ret_1m": 5.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -143,8 +143,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 173500.0,
-    "ret_1m": 13.3,
+    "close": 168600.0,
+    "ret_1m": 2.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -215,8 +215,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 435000.0,
-    "ret_1m": 8.3,
+    "close": 427000.0,
+    "ret_1m": -0.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -291,8 +291,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 69300.0,
-    "ret_1m": 3.3,
+    "close": 67000.0,
+    "ret_1m": -4.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -363,8 +363,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 96300.0,
-    "ret_1m": 19.8,
+    "close": 94300.0,
+    "ret_1m": 10.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -444,8 +444,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 350000.0,
-    "ret_1m": 19.5,
+    "close": 338000.0,
+    "ret_1m": 11.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -525,8 +525,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 7010.0,
-    "ret_1m": 7.2,
+    "close": 7040.0,
+    "ret_1m": 4.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -601,8 +601,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 18550.0,
-    "ret_1m": 2.3,
+    "close": 18520.0,
+    "ret_1m": 1.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -667,8 +667,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 936000.0,
-    "ret_1m": 17.4,
+    "close": 932000.0,
+    "ret_1m": 13.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -748,8 +748,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 348000.0,
-    "ret_1m": 33.1,
+    "close": 370000.0,
+    "ret_1m": 36.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -829,8 +829,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 169800.0,
-    "ret_1m": 35.7,
+    "close": 177600.0,
+    "ret_1m": 29.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -901,8 +901,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 1187000.0,
-    "ret_1m": 7.8,
+    "close": 1175000.0,
+    "ret_1m": 5.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -972,7 +972,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 16.0
     }
   },
   "005930": {
@@ -990,8 +990,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 182300.0,
-    "ret_1m": 0.9,
+    "close": 183900.0,
+    "ret_1m": 0.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1069,7 +1069,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 16.0
     }
   },
   "036930": {
@@ -1082,8 +1082,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 142300.0,
-    "ret_1m": -2.4,
+    "close": 141500.0,
+    "ret_1m": -2.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1154,8 +1154,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 168700.0,
-    "ret_1m": 9.5,
+    "close": 164600.0,
+    "ret_1m": 5.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1221,8 +1221,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 53000.0,
-    "ret_1m": 15.8,
+    "close": 52500.0,
+    "ret_1m": 12.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1288,8 +1288,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 233000.0,
-    "ret_1m": -2.3,
+    "close": 231500.0,
+    "ret_1m": -4.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1355,8 +1355,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 42450.0,
-    "ret_1m": 10.5,
+    "close": 42000.0,
+    "ret_1m": 5.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1476,7 +1476,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "watch",
-      "timing_score": 63.0
+      "timing_score": 72.0
     }
   },
   "018260": {
@@ -1489,8 +1489,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 289500.0,
-    "ret_1m": 61.8,
+    "close": 305500.0,
+    "ret_1m": 70.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1543,7 +1543,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "watch",
-      "timing_score": 63.0
+      "timing_score": 72.0
     }
   },
   "035900": {
@@ -1556,8 +1556,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 47500.0,
-    "ret_1m": 6.1,
+    "close": 47150.0,
+    "ret_1m": 2.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1623,8 +1623,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 90400.0,
-    "ret_1m": -1.5,
+    "close": 89800.0,
+    "ret_1m": -6.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1690,8 +1690,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 178100.0,
-    "ret_1m": 3.8,
+    "close": 176600.0,
+    "ret_1m": 3.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1757,8 +1757,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 185100.0,
-    "ret_1m": 9.5,
+    "close": 183600.0,
+    "ret_1m": 8.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1824,8 +1824,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 200500.0,
-    "ret_1m": 4.8,
+    "close": 197200.0,
+    "ret_1m": 1.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1896,8 +1896,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 157400.0,
-    "ret_1m": 4.4,
+    "close": 158800.0,
+    "ret_1m": 4.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -1968,8 +1968,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 30700.0,
-    "ret_1m": 5.5,
+    "close": 30850.0,
+    "ret_1m": 4.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2035,8 +2035,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 73500.0,
-    "ret_1m": 12.2,
+    "close": 76000.0,
+    "ret_1m": 16.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2102,8 +2102,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 47400.0,
-    "ret_1m": 7.2,
+    "close": 47600.0,
+    "ret_1m": 6.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2169,8 +2169,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 14950.0,
-    "ret_1m": 1.7,
+    "close": 15000.0,
+    "ret_1m": 0.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2241,8 +2241,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 109900.0,
-    "ret_1m": 26.9,
+    "close": 111900.0,
+    "ret_1m": 20.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2304,7 +2304,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "watch",
-      "timing_score": 81.5
+      "timing_score": 75.5
     }
   },
   "005380": {
@@ -2322,8 +2322,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 317000.0,
-    "ret_1m": 27.6,
+    "close": 326000.0,
+    "ret_1m": 23.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2385,7 +2385,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "watch",
-      "timing_score": 81.5
+      "timing_score": 75.5
     }
   },
   "012330": {
@@ -2398,8 +2398,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 445000.0,
-    "ret_1m": 41.0,
+    "close": 461000.0,
+    "ret_1m": 33.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2452,7 +2452,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "watch",
-      "timing_score": 81.5
+      "timing_score": 75.5
     }
   },
   "204320": {
@@ -2465,8 +2465,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 45750.0,
-    "ret_1m": 49.3,
+    "close": 46050.0,
+    "ret_1m": 39.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2519,7 +2519,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "watch",
-      "timing_score": 81.5
+      "timing_score": 75.5
     }
   },
   "044820": {
@@ -2532,8 +2532,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 32250.0,
-    "ret_1m": 39.9,
+    "close": 30400.0,
+    "ret_1m": 26.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2599,8 +2599,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 239500.0,
-    "ret_1m": -2.2,
+    "close": 236500.0,
+    "ret_1m": -4.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2671,8 +2671,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 137200.0,
-    "ret_1m": 1.7,
+    "close": 134800.0,
+    "ret_1m": -2.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2770,8 +2770,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 291000.0,
-    "ret_1m": 7.4,
+    "close": 288000.0,
+    "ret_1m": 8.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2824,7 +2824,7 @@
       "upside_pct": null,
       "composite": 1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 16.0
     }
   },
   "023530": {
@@ -2837,8 +2837,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 75600.0,
-    "ret_1m": -1.7,
+    "close": 74600.0,
+    "ret_1m": -2.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2891,7 +2891,7 @@
       "upside_pct": null,
       "composite": 1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 16.0
     }
   },
   "139480": {
@@ -2909,8 +2909,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 72000.0,
-    "ret_1m": 15.6,
+    "close": 72100.0,
+    "ret_1m": 15.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -2963,7 +2963,7 @@
       "upside_pct": null,
       "composite": 1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 16.0
     }
   },
   "003230": {
@@ -2981,8 +2981,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 1141000.0,
-    "ret_1m": -4.4,
+    "close": 1092000.0,
+    "ret_1m": -9.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3048,8 +3048,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 351500.0,
-    "ret_1m": 5.2,
+    "close": 347500.0,
+    "ret_1m": 2.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3115,8 +3115,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 161800.0,
-    "ret_1m": -9.8,
+    "close": 159500.0,
+    "ret_1m": -13.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3182,8 +3182,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 187600.0,
-    "ret_1m": 6.2,
+    "close": 185800.0,
+    "ret_1m": 4.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3249,8 +3249,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 117500.0,
-    "ret_1m": 2.6,
+    "close": 117000.0,
+    "ret_1m": 0.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3316,8 +3316,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 45050.0,
-    "ret_1m": 14.5,
+    "close": 44950.0,
+    "ret_1m": 13.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3383,8 +3383,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 26700.0,
-    "ret_1m": 31.2,
+    "close": 25850.0,
+    "ret_1m": 21.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3450,8 +3450,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 229500.0,
-    "ret_1m": -15.6,
+    "close": 223000.0,
+    "ret_1m": -15.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3517,8 +3517,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 16430.0,
-    "ret_1m": 3.9,
+    "close": 13710.0,
+    "ret_1m": -12.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3584,8 +3584,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 75500.0,
-    "ret_1m": -0.8,
+    "close": 74000.0,
+    "ret_1m": -3.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3656,8 +3656,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 215000.0,
-    "ret_1m": 6.2,
+    "close": 212000.0,
+    "ret_1m": 2.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3732,8 +3732,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 448000.0,
-    "ret_1m": 2.9,
+    "close": 443000.0,
+    "ret_1m": -1.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3804,8 +3804,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 181400.0,
-    "ret_1m": 7.3,
+    "close": 176600.0,
+    "ret_1m": 11.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3876,8 +3876,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 1437000.0,
-    "ret_1m": 11.1,
+    "close": 1426000.0,
+    "ret_1m": 10.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -3953,7 +3953,7 @@
     "brief_source": null,
     "brief_updated": null,
     "close": 85900.0,
-    "ret_1m": 4.0,
+    "ret_1m": 0.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4019,8 +4019,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 112900.0,
-    "ret_1m": -4.3,
+    "close": 113900.0,
+    "ret_1m": -6.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4086,8 +4086,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 142900.0,
-    "ret_1m": -1.4,
+    "close": 143700.0,
+    "ret_1m": -3.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4153,8 +4153,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 30000.0,
-    "ret_1m": -2.0,
+    "close": 30150.0,
+    "ret_1m": -3.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4220,8 +4220,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 597000.0,
-    "ret_1m": 23.5,
+    "close": 599000.0,
+    "ret_1m": 19.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4268,7 +4268,7 @@
       "upside_pct": null,
       "composite": null,
       "timing_state": "관측부족",
-      "timing_score": 25.0
+      "timing_score": 30.0
     }
   },
   "001450": {
@@ -4281,8 +4281,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 46050.0,
-    "ret_1m": 45.3,
+    "close": 45450.0,
+    "ret_1m": 40.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4335,7 +4335,7 @@
       "upside_pct": null,
       "composite": null,
       "timing_state": "관측부족",
-      "timing_score": 25.0
+      "timing_score": 30.0
     }
   },
   "005830": {
@@ -4348,8 +4348,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 176500.0,
-    "ret_1m": 10.8,
+    "close": 175700.0,
+    "ret_1m": 7.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4402,7 +4402,7 @@
       "upside_pct": null,
       "composite": null,
       "timing_state": "관측부족",
-      "timing_score": 25.0
+      "timing_score": 30.0
     }
   },
   "032830": {
@@ -4415,8 +4415,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 280000.0,
-    "ret_1m": 22.3,
+    "close": 278500.0,
+    "ret_1m": 17.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4469,7 +4469,7 @@
       "upside_pct": null,
       "composite": null,
       "timing_state": "관측부족",
-      "timing_score": 25.0
+      "timing_score": 30.0
     }
   },
   "006800": {
@@ -4482,8 +4482,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 25800.0,
-    "ret_1m": 40.9,
+    "close": 26450.0,
+    "ret_1m": 40.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4536,7 +4536,7 @@
       "upside_pct": null,
       "composite": -1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 30.0
     }
   },
   "016360": {
@@ -4549,8 +4549,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 80800.0,
-    "ret_1m": 18.3,
+    "close": 81800.0,
+    "ret_1m": 17.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4603,7 +4603,7 @@
       "upside_pct": null,
       "composite": null,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 30.0
     }
   },
   "039490": {
@@ -4616,8 +4616,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 252500.0,
-    "ret_1m": 32.5,
+    "close": 256500.0,
+    "ret_1m": 31.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4670,7 +4670,7 @@
       "upside_pct": null,
       "composite": 1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 30.0
     }
   },
   "071050": {
@@ -4683,8 +4683,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 148700.0,
-    "ret_1m": 21.6,
+    "close": 150600.0,
+    "ret_1m": 20.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4737,7 +4737,7 @@
       "upside_pct": null,
       "composite": 1.0,
       "timing_state": "관측부족",
-      "timing_score": 20.0
+      "timing_score": 30.0
     }
   },
   "000720": {
@@ -4755,8 +4755,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 92000.0,
-    "ret_1m": 36.7,
+    "close": 90800.0,
+    "ret_1m": 34.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4808,8 +4808,8 @@
       "rank_in_level2": 1,
       "upside_pct": null,
       "composite": 0.0,
-      "timing_state": "watch",
-      "timing_score": 68.5
+      "timing_state": "관측부족",
+      "timing_score": 21.0
     }
   },
   "028050": {
@@ -4822,8 +4822,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 71600.0,
-    "ret_1m": 28.5,
+    "close": 70900.0,
+    "ret_1m": 22.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4875,8 +4875,8 @@
       "rank_in_level2": 2,
       "upside_pct": null,
       "composite": -1.0,
-      "timing_state": "watch",
-      "timing_score": 68.5
+      "timing_state": "관측부족",
+      "timing_score": 21.0
     }
   },
   "375500": {
@@ -4889,8 +4889,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 51800.0,
-    "ret_1m": 16.8,
+    "close": 51600.0,
+    "ret_1m": 16.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -4942,8 +4942,8 @@
       "rank_in_level2": 3,
       "upside_pct": null,
       "composite": -1.0,
-      "timing_state": "watch",
-      "timing_score": 68.5
+      "timing_state": "관측부족",
+      "timing_score": 21.0
     }
   },
   "012450": {
@@ -4961,8 +4961,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 747000.0,
-    "ret_1m": 28.6,
+    "close": 735000.0,
+    "ret_1m": 20.1,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5027,8 +5027,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 109600.0,
-    "ret_1m": 15.4,
+    "close": 108300.0,
+    "ret_1m": 12.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5094,8 +5094,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 73400.0,
-    "ret_1m": 26.6,
+    "close": 73000.0,
+    "ret_1m": 25.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5161,8 +5161,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 438500.0,
-    "ret_1m": 29.0,
+    "close": 429500.0,
+    "ret_1m": 21.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5233,8 +5233,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 107000.0,
-    "ret_1m": 27.2,
+    "close": 108100.0,
+    "ret_1m": 21.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5306,7 +5306,7 @@
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
     "close": 321000.0,
-    "ret_1m": 28.4,
+    "ret_1m": 25.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5372,8 +5372,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 537000.0,
-    "ret_1m": 18.3,
+    "close": 533000.0,
+    "ret_1m": 15.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5440,7 +5440,7 @@
     "brief_source": null,
     "brief_updated": null,
     "close": 48600.0,
-    "ret_1m": 1.8,
+    "ret_1m": 0.0,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5515,8 +5515,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 526000.0,
-    "ret_1m": 27.7,
+    "close": 537000.0,
+    "ret_1m": 18.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5582,8 +5582,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 58000.0,
-    "ret_1m": 20.5,
+    "close": 57500.0,
+    "ret_1m": 11.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5649,8 +5649,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 21150.0,
-    "ret_1m": 25.9,
+    "close": 20800.0,
+    "ret_1m": 20.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5716,8 +5716,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 156600.0,
-    "ret_1m": 39.8,
+    "close": 155800.0,
+    "ret_1m": 33.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5788,8 +5788,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 555000.0,
-    "ret_1m": 44.2,
+    "close": 551000.0,
+    "ret_1m": 43.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5855,8 +5855,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 2213000.0,
-    "ret_1m": 33.2,
+    "close": 2193000.0,
+    "ret_1m": 29.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5927,8 +5927,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 274500.0,
-    "ret_1m": 28.0,
+    "close": 271500.0,
+    "ret_1m": 23.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -5989,8 +5989,8 @@
       "rank_in_level2": 1,
       "upside_pct": null,
       "composite": 1.0,
-      "timing_state": "watch",
-      "timing_score": 67.5
+      "timing_state": "관측부족",
+      "timing_score": 20.0
     }
   },
   "010140": {
@@ -6003,8 +6003,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 16190.0,
-    "ret_1m": 11.4,
+    "close": 15900.0,
+    "ret_1m": 8.5,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6056,8 +6056,8 @@
       "rank_in_level2": 2,
       "upside_pct": null,
       "composite": 0.0,
-      "timing_state": "watch",
-      "timing_score": 67.5
+      "timing_state": "관측부족",
+      "timing_score": 20.0
     }
   },
   "042660": {
@@ -6075,8 +6075,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 53200.0,
-    "ret_1m": 31.7,
+    "close": 52100.0,
+    "ret_1m": 24.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6128,8 +6128,8 @@
       "rank_in_level2": 3,
       "upside_pct": null,
       "composite": 0.0,
-      "timing_state": "watch",
-      "timing_score": 67.5
+      "timing_state": "관측부족",
+      "timing_score": 20.0
     }
   },
   "329180": {
@@ -6142,8 +6142,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 284500.0,
-    "ret_1m": 18.3,
+    "close": 277500.0,
+    "ret_1m": 14.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6189,8 +6189,8 @@
       "rank_in_level2": 4,
       "upside_pct": null,
       "composite": -1.0,
-      "timing_state": "watch",
-      "timing_score": 67.5
+      "timing_state": "관측부족",
+      "timing_score": 20.0
     }
   },
   "000120": {
@@ -6203,8 +6203,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 69100.0,
-    "ret_1m": 2.1,
+    "close": 71800.0,
+    "ret_1m": 5.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6270,8 +6270,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 29900.0,
-    "ret_1m": -1.6,
+    "close": 29650.0,
+    "ret_1m": -3.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6337,8 +6337,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 24050.0,
-    "ret_1m": 13.2,
+    "close": 23850.0,
+    "ret_1m": 8.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6404,8 +6404,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 56600.0,
-    "ret_1m": 31.8,
+    "close": 57900.0,
+    "ret_1m": 33.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6471,8 +6471,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 104600.0,
-    "ret_1m": 16.7,
+    "close": 104500.0,
+    "ret_1m": 15.7,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6538,8 +6538,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 265000.0,
-    "ret_1m": 36.5,
+    "close": 262000.0,
+    "ret_1m": 26.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6605,8 +6605,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 31650.0,
-    "ret_1m": 18.8,
+    "close": 31550.0,
+    "ret_1m": 18.2,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6652,8 +6652,8 @@
       "rank_in_level2": 4,
       "upside_pct": null,
       "composite": -1.0,
-      "timing_state": "watch",
-      "timing_score": 65.5
+      "timing_state": "관측부족",
+      "timing_score": 16.0
     }
   },
   "005490": {
@@ -6671,8 +6671,8 @@
     ],
     "brief_source": "DART 사업보고서·애널리스트 리포트 종합",
     "brief_updated": "2026-06",
-    "close": 280000.0,
-    "ret_1m": 14.5,
+    "close": 279000.0,
+    "ret_1m": 11.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6724,8 +6724,8 @@
       "rank_in_level2": 1,
       "upside_pct": null,
       "composite": 1.0,
-      "timing_state": "watch",
-      "timing_score": 65.5
+      "timing_state": "관측부족",
+      "timing_score": 16.0
     }
   },
   "010130": {
@@ -6738,8 +6738,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 1088000.0,
-    "ret_1m": 48.6,
+    "close": 980000.0,
+    "ret_1m": 32.3,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6791,8 +6791,8 @@
       "rank_in_level2": 2,
       "upside_pct": null,
       "composite": 1.0,
-      "timing_state": "watch",
-      "timing_score": 65.5
+      "timing_state": "관측부족",
+      "timing_score": 16.0
     }
   },
   "103140": {
@@ -6805,8 +6805,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 55400.0,
-    "ret_1m": 24.6,
+    "close": 55100.0,
+    "ret_1m": 22.9,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6858,8 +6858,8 @@
       "rank_in_level2": 3,
       "upside_pct": null,
       "composite": 0.0,
-      "timing_state": "watch",
-      "timing_score": 65.5
+      "timing_state": "관측부족",
+      "timing_score": 16.0
     }
   },
   "010950": {
@@ -6872,8 +6872,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 96500.0,
-    "ret_1m": 3.3,
+    "close": 95200.0,
+    "ret_1m": 1.6,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -6939,8 +6939,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 73900.0,
-    "ret_1m": 5.6,
+    "close": 72500.0,
+    "ret_1m": 5.8,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,
@@ -7006,8 +7006,8 @@
     "risks": null,
     "brief_source": null,
     "brief_updated": null,
-    "close": 93700.0,
-    "ret_1m": 2.2,
+    "close": 92500.0,
+    "ret_1m": 2.4,
     "analyst": {
       "n_buy": 0,
       "n_hold": 0,

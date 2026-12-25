@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-24T02:29:09",
-  "n_obs": 1230,
+  "as_of": "2026-12-25T02:18:33",
+  "n_obs": 1260,
   "lookback_days": 60,
   "fwd_days": 20,
-  "ic_rs_fwd": -0.023,
-  "rs_high_fwd_pct": -0.42,
-  "rs_low_fwd_pct": -1.58,
+  "ic_rs_fwd": -0.024,
+  "rs_high_fwd_pct": -0.28,
+  "rs_low_fwd_pct": -1.24,
   "trend_up_fwd_pct": -1.65,
-  "trend_dn_fwd_pct": -1.78,
-  "avg_fwd_pct": -1.73,
+  "trend_dn_fwd_pct": -1.47,
+  "avg_fwd_pct": -1.54,
   "note": "가격이력 ~6개월 · 표본 소량 · 디렉셔널 참고용"
 }
