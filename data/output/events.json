@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-29",
+    "level2_id": "S8_chemicals",
+    "level2_name": "화학·석유화학",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 75.5,
+      "rs_3m": 7.94,
+      "breadth_pct": 100.0
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "level2_id": "S7_transport",
+    "level2_name": "운송 (해운·항공·물류)",
+    "event_type": "timing_watch",
+    "from_state": "hold",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 68.0,
+      "rs_3m": 13.44,
+      "breadth_pct": 66.7
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "level2_id": "S2_entertainment",
+    "level2_name": "엔터테인먼트·미디어",
+    "event_type": "timing_watch",
+    "from_state": "hold",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 67.0,
+      "rs_3m": 19.21,
+      "breadth_pct": 100.0
+    }
+  },
+  {
     "date": "2026-12-24",
     "level2_id": "S8_steel",
     "level2_name": "철강·비철금속",
@@ -478,45 +517,6 @@
       "timing_score": 72.0,
       "rs_3m": 14.5,
       "breadth_pct": 60.0
-    }
-  },
-  {
-    "date": "2026-10-19",
-    "level2_id": "S7_machinery",
-    "level2_name": "기계·로봇",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 58.6,
-      "rs_3m": -29.44,
-      "breadth_pct": 0.0
-    }
-  },
-  {
-    "date": "2026-10-19",
-    "level2_id": "S5_medtech",
-    "level2_name": "의료기기·미용의료",
-    "event_type": "timing_watch",
-    "from_state": "hold",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 63.3,
-      "rs_3m": 6.69,
-      "breadth_pct": 0.0
-    }
-  },
-  {
-    "date": "2026-10-19",
-    "level2_id": "S2_entertainment",
-    "level2_name": "엔터테인먼트·미디어",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 68.6,
-      "rs_3m": 2.54,
-      "breadth_pct": 33.3
     }
   }
 ]
