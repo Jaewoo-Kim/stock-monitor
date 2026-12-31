@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-31",
+    "level2_id": "S5_pharma",
+    "level2_name": "제약·바이오",
+    "event_type": "timing_buy",
+    "from_state": "watch",
+    "to_state": "buy",
+    "detail": {
+      "timing_score": 93.5,
+      "rs_3m": 14.07,
+      "breadth_pct": 40.0
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "level2_id": "S6_securities",
+    "level2_name": "증권",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 62.0,
+      "rs_3m": -7.1,
+      "breadth_pct": 50.0
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "level2_id": "S3_auto",
+    "level2_name": "자동차·부품",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 66.0,
+      "rs_3m": 6.75,
+      "breadth_pct": 100.0
+    }
+  },
+  {
+    "date": "2026-12-31",
+    "level2_id": "S1_battery",
+    "level2_name": "2차전지",
+    "event_type": "timing_watch",
+    "from_state": "관측부족",
+    "to_state": "watch",
+    "detail": {
+      "timing_score": 73.5,
+      "rs_3m": 5.24,
+      "breadth_pct": 60.0
+    }
+  },
+  {
     "date": "2026-12-30",
     "level2_id": "S7_holding",
     "level2_name": "지주·복합기업",
@@ -464,58 +516,6 @@
     "detail": {
       "timing_score": 64.5,
       "rs_3m": 12.91,
-      "breadth_pct": 25.0
-    }
-  },
-  {
-    "date": "2026-11-06",
-    "level2_id": "S2_internet",
-    "level2_name": "인터넷·플랫폼",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 68.5,
-      "rs_3m": 8.86,
-      "breadth_pct": 0.0
-    }
-  },
-  {
-    "date": "2026-11-05",
-    "level2_id": "S5_pharma",
-    "level2_name": "제약·바이오",
-    "event_type": "timing_watch",
-    "from_state": "관측부족",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 77.5,
-      "rs_3m": 22.4,
-      "breadth_pct": 60.0
-    }
-  },
-  {
-    "date": "2026-10-29",
-    "level2_id": "S1_software",
-    "level2_name": "소프트웨어·IT서비스",
-    "event_type": "timing_watch",
-    "from_state": "hold",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 68.0,
-      "rs_3m": 50.14,
-      "breadth_pct": 100.0
-    }
-  },
-  {
-    "date": "2026-10-26",
-    "level2_id": "S5_medtech",
-    "level2_name": "의료기기·미용의료",
-    "event_type": "timing_watch",
-    "from_state": "hold",
-    "to_state": "watch",
-    "detail": {
-      "timing_score": 63.7,
-      "rs_3m": 5.07,
       "breadth_pct": 25.0
     }
   }
